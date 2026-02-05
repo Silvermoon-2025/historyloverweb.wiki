@@ -4,6 +4,6 @@
 The official community is a place to provide information regarding the website. If you wish, you are welcome to join and visit, but please adhere to the rules within the channel and refrain from spreading illegal or disciplinary information.
 
 ### 我们的官方信息发布平台 Our Official Information Release Platforms
-腾讯频道：https://pd.qq.com/g/HLWChannel2025?_wv=3&_wwv=128&appChannel=share&inviteCode=234ewGaHoo6&businessType=9
+腾讯频道（Tencent Channel）：https://pd.qq.com/g/HLWChannel2025?_wv=3&_wwv=128&appChannel=share&inviteCode=234ewGaHoo6&businessType=9
 
-Tencent Channel: https://pd.qq.com/g/HLWChannel2025?_wv=3&_wwv=128&appChannel=share&inviteCode=234ewGaHoo6&businessType=9
+夏腾宫网站系统服务平台（HLW Web System Service Platform）：https://docs.qq.com/space/DUk1scGtnQmthaEp4
